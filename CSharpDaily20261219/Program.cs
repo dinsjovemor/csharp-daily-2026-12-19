@@ -1,10 +1,16 @@
-﻿namespace CSharpDaily20261219
+﻿using System.Security.Cryptography.X509Certificates;
+
+namespace CSharpDaily20261219
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            PirateShip piratskibet = new PirateShip("Purple Pearl", "Capitain Dino", 100);
+            piratskibet.NumberOfCannons = 75;
+            Console.WriteLine(piratskibet.Name);
+            Console.WriteLine(piratskibet.Capitain);
+            Console.WriteLine(piratskibet.NumberOfCannons);
         }
     }
 }
