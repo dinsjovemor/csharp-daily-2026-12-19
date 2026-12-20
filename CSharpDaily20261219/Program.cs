@@ -11,6 +11,14 @@ namespace CSharpDaily20261219
             Console.WriteLine(piratskibet.Name);
             Console.WriteLine(piratskibet.Capitain);
             Console.WriteLine(piratskibet.NumberOfCannons);
+
+            PirateShip piratskibto = new PirateShip("The Flying Unicorn","Capitain Musegøj", 25);
+            piratskibto.NumberOfCannons = 15;
+            Console.WriteLine(piratskibet.NumberOfCannons);
+            Console.WriteLine(piratskibto.NumberOfCannons);
+
+
+
         }
     }
 }
